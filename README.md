@@ -1,6 +1,6 @@
 # Foldra
 
-A tabbed file explorer for Windows 10 and 11, built on WPF (.NET 9) with no third-party UI libraries.
+A tabbed file explorer for Windows 10 and 11, built on WPF (.NET 10) with no third-party UI libraries.
 
 As much of the logic as possible is deliberately left to the Windows shell: context menus,
 file operations, icons, thumbnails and search come from the system, not from custom code.
@@ -21,7 +21,7 @@ A self-contained single-file build is attached to each
 dotnet build FileExplorer.sln
 ```
 
-The executable ends up in `src/FileExplorer/bin/Debug/net9.0-windows/Foldra.exe`.
+The executable ends up in `src/FileExplorer/bin/x64/Debug/net10.0-windows/Foldra.exe`.
 
 Self-contained single file (runs without an installed .NET runtime, ~60 MB):
 
