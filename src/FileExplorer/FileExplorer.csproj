@@ -11,7 +11,7 @@
     <AssemblyName>Foldra</AssemblyName>
     <Product>Foldra</Product>
     <AssemblyTitle>Foldra</AssemblyTitle>
-    <Version>0.1.0-alpha</Version>
+    <Version>0.1.1-alpha</Version>
     <Copyright>Copyright (C) 2026 mogeldev. Licensed under GPL-3.0.</Copyright>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Assets\Foldra.ico</ApplicationIcon>
