@@ -1,5 +1,7 @@
 # Foldra
 
+[![Build Status](https://github.com/mogeldev/Foldra/actions/workflows/build.yml/badge.svg)](https://github.com/mogeldev/Foldra/actions/workflows/build.yml)
+
 A tabbed file explorer for Windows 10 and 11, built on WPF (.NET 10) with no third-party UI libraries.
 
 As much of the logic as possible is deliberately left to the Windows shell: context menus,
